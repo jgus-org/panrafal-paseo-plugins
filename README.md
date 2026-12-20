@@ -4,7 +4,7 @@ Trusted local [Paseo](https://paseo.sh) plugins for watching agents, searching p
 linking tasks, and opening a remote editor. Each directory is its own plugin and installs
 independently.
 
-These plugins use the 0.8 plugin SDK. They need **Paseo 0.8 or a current nightly**. Plugins are
+These plugins use the 0.8 plugin SDK. Most need **Paseo 0.7.2 or later**; `profile-routing` and `skills-usage` need **Paseo 0.8.0 or later**. Plugins are
 trusted, unsandboxed code: the server entry can read files and run commands on the daemon machine,
 and the client entry runs inside the Paseo app.
 
